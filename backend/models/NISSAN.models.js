@@ -2,7 +2,7 @@ import{ Schema, model} from "mongoose";
 
 const EsquemaEmpleados = new Schema( {
     "numero de empleado": 2,
-    nombre: JHXNXX,
+    nombre: JHXNXX
     sueldo: 4,500
 })
 
